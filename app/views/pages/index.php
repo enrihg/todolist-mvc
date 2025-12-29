@@ -1,0 +1,2 @@
+<h2>Bienvenido a la aplicación de todos</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci atque quidem perspiciatis tenetur, labore inventore nostrum molestiae doloribus cum laborum asperiores voluptatem aut at necessitatibus eaque facilis hic sapiente in.</p>
