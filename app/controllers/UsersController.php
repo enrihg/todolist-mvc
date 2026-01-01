@@ -31,7 +31,7 @@ class UsersController
   {
     if ($_SERVER['REQUEST_METHOD'] == 'POST') {
       User::register();
-      header('Location:?controller=users&action=showloginForm');
+      header('Location:?controller=users&action=showLoginForm');
     }
   }
 }
