@@ -1,17 +1,19 @@
-<h2>Editar Todo</h2>
+<h2>Editar tarea</h2>
 <form action="" method="post">
+  <!-- <div>
+    <label for="id" class="form-label">ID:</label>
+    <input id="id" class="form-control" name="id" type="text" value="<?php echo $todo->id ?>" readonly>
+  </div> -->
   <div>
-    <label for="id">ID:</label>
-    <input id="id" name="id" type="text" value="<?php echo $todo->id ?>" readonly>
+    <label for="name" class="form-label">Nombre de la tarea:</label>
+    <input id="name" class="form-control" name="name" type="text" value="<?php echo $todo->name ?>" required>
   </div>
-  <div>
-    <label for="name">Edit name:</label>
-    <input id="name" name="name" type="text" value="<?php echo $todo->name ?>" required>
+  <!-- <div>
+    <label for="completed" class="form-label" >Completed:</label>
+    <input id="completed" class="form-control" name="completed" type="text" value="<?php echo $todo->completed ?>" readonly>
+  </div> -->
+  <div class="mt-3 text-center">
+    <button class="btn btn-primary" type="submit">Confirmar</button>
+    <a class="btn btn-secondary" href="?controller=todos&action=index">Cancelar</a>
   </div>
-  <div>
-    <label for="completed">Completed</label>
-    <input id="completed" name="completed" type="text" value="<?php echo $todo->completed ?>" readonly>
-  </div>
-  <button type="submit">Edit</button>
-  <a href="?controller=todos&action=index">Cancel</a>
 </form>
